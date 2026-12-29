@@ -1,0 +1,8 @@
+homepage:
+  show_experience: true            # 학력/경력/수상 카드 표시
+  show_news: false                 # News 미사용 (필요 시 true 로 변경)
+  show_selected_publications: true # 홈에 대표 논문(selected: true) 표시
+  num_news: 10
+
+# 푸터 우측 문구 (비워두면 표시 안 함)
+footer_text: ""

@@ -1,0 +1,26 @@
+# ============================================================
+#  사이트 전역 설정 (Jekyll)
+#  - 이 파일을 수정하면 `bundle exec jekyll serve`를 재시작해야 반영됩니다.
+# ============================================================
+
+# [중요] GitHub Pages 개인 사이트(username.github.io)는 baseurl을 비워둡니다("").
+#        프로젝트 사이트(username.github.io/repo)일 때만 "/repo" 형태로 둡니다.
+baseurl: ""
+
+# 사이트 메타 정보 (SEO/브라우저 탭 표시용)
+title: "Sehun Lee"
+description: "Sehun Lee — academic homepage: publications and projects."
+url: "https://danu9327.github.io"   # [TODO] 본인 GitHub 사용자명으로 변경
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-email-protect
+
+timezone: Asia/Seoul
+
+collections:
+  - publications
+  - news
+  - showcase
+  - posts

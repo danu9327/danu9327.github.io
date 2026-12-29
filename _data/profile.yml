@@ -1,0 +1,73 @@
+# ============================================================
+#  프로필 정보: 홈 화면에 표시됩니다.
+#  [TODO] 를 검색해 채우세요. 주석(#) 처리된 항목은 화면에 나오지 않습니다.
+# ============================================================
+
+primary_name: "Sehun Lee"
+secondary_name: "이세훈"
+navbar_name: "Sehun Lee"
+
+positions:
+- name: "M.S. Student"        # 예: M.S. Student
+- name: "Kyonggi University"     # 예: Kyonggi University
+
+email: "redkye2@kyonggi.ac.kr"  # [TODO] 공개할 이메일
+github: danu9327       # [TODO]
+# cv_link: /assets/Sehun_Lee_CV.pdf   # [TODO] 전화번호 등은 지운 CV
+gscholar: "https://scholar.google.com/citations?hl=ko&user=9FhinfkAAAAJ&view_op=list_works&gmla=AD5itAraeyQrwcpi7TGmu1ef1h0qLAVbf7ghSv8B7c-VjBZ7fytb6gnxTJxPnx-9MvSwL_HuZUVBhsoi06HeXPIXn_Fan-2MXFugYPiLlJGX2lAbJZKxA_aqbw"   # [TODO]
+# linkedin: your-linkedin-id
+orcid: 0009-0006-0293-7544
+
+short_bio_text_justify: true
+# [TODO] 소개글. 첫 문장은 직접 작성, 둘째 문장은 논문 제목을 바탕으로 쓴 초안입니다.
+short_bio: >-
+  <p>저는 경기대학교 AI Vision 연구실 석사과정생 이세훈입니다.</p>
+  <p>
+    주요 연구 분야는 <strong>산업 제품의 양불 판별을 위한 이상탐지</strong>,
+    <strong>다양한 부품을 하나의 모델로 다루는 비지도 통합 이상탐지</strong>,
+    <strong>실내 공간 이상탐지</strong>입니다.
+  </p>
+
+# [TODO] 논문 제목을 바탕으로 쓴 초안입니다. 확인 후 수정하세요.
+research_interests:
+- "Computer Vision"
+- "Unified Anomaly Detection"
+- "Unsupervised Anomaly Detection"
+- "Large Language Model"
+
+# [TODO] 사진을 assets/images/photos/ 에 넣고 주석 해제
+portrait_url: /assets/images/photos/lee.jpeg
+
+# --- 학력 (최신순) [TODO] ---
+education:
+ - name: "Kyonggi University"
+   dept: "Computer Science"
+   position: "M.S. Student · Advisor: Junho Ahn"
+   date: "Mar. 2025 - present"
+ - name: "Kyonggi University"
+   dept: "Artificial Intelligence"
+   position: "B.S."
+   date: "Mar. 2019 - Feb. 2025"
+
+# --- 특허 [TODO] ---
+patents:
+ - name: "OIS 액추에이터 결함 판별 장치 및 방법"
+   number: "Korea Patent No. 10-3041887"
+   date: 2026
+
+# --- 수상/장학 [TODO] --- (pdf 는 선택)
+honors:
+ - name: "감사장, 국군지휘통신사령관"
+   date: 2026
+ - name: "장려상, 경기대학교 ICT안전융합인재양성센터"
+   date: 2026
+ - name: "최우수논문상, 한국데이터사이언스학회 동계학술대회"
+   date: 2025
+ - name: "우수논문상, 한국데이터사이언스학회 춘계학술대회"
+   date: 2025
+ - name: "심화캡스톤디자인 금상, 경기대학교 SW중심대학사업단"
+   date: 2024
+ - name: "SW상상기업 장려상, 경기대학교 SW중심대학사업단"
+   date: 2024
+ - name: "기초캡스톤디자인 금상, 경기대학교 SW중심대학사업단"
+   date: 2023

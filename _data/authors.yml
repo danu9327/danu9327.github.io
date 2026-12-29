@@ -1,0 +1,8 @@
+# 본인 이름은 bold 처리, 공저자는 url 링크를 달 수 있습니다.
+"Sehun Lee":
+  bold: true
+"이세훈":
+  bold: true
+
+# "Junho Ahn":
+#   url: https://example.com
