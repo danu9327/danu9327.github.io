@@ -4,7 +4,7 @@ show: true
 selected: false
 date: 2024-01-02 00:01:00 +0900
 group: "프로젝트"
-# cover: /assets/images/projects/2024-defense-ai-ta.png
+cover: /assets/images/projects/2024-defense-ai-ta.jpg
 ---
 <div class="card-body">
   <h5 class="card-title">2024 국방 AI 교육 조교</h5>
