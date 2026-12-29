@@ -1,4 +1,4 @@
-{% comment %} Honors — item.pdf 가 있으면 상장 PDF 보기 링크 표시 {% endcomment %}
+{% comment %} Honors — item.file(이미지 또는 PDF)이 있으면 "상장 보기" 버튼 표시 {% endcomment %}
 {% if site.data.profile.honors %}
 <div class="my-3 p-0 bg-white shadow-sm rounded-xl">
     <h6 class="border-bottom border-gray p-3 mb-0"><i class="fas fa-award"></i> Honors</h6>
@@ -7,7 +7,12 @@
         <li class="d-flex {% unless forloop.last %}mb-2{% endunless %}">
             <div>
                 {{ item.name }}
-                {% if item.pdf %}<a href="{{ item.pdf | relative_url }}" target="_blank" title="View certificate (PDF)" class="ml-1"><i class="fas fa-file-pdf"></i></a>{% endif %}
+                {% assign award_file = item.file | default: item.pdf %}
+                {% if award_file %}
+                <a class="btn btn-sm btn-outline-secondary py-0 px-2 ml-1 no-break" style="font-size: .75rem;" target="_blank" rel="noopener" href="{{ award_file | relative_url }}" aria-label="{{ item.name | escape }} 상장 보기">
+                    <i class="fas {% if award_file contains '.pdf' %}fa-file-pdf{% else %}fa-image{% endif %}"></i> 상장 보기
+                </a>
+                {% endif %}
             </div>
             <div class="ml-auto pl-2 no-break"><em>{{ item.date }}</em></div>
         </li>

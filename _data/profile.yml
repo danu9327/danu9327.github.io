@@ -62,19 +62,26 @@ patents:
    number: "Korea Patent No. 10-3041887"
    date: 2026
 
-# --- 수상/장학 [TODO] --- (pdf 는 선택)
+# --- 수상/장학 --- (file: 상장 이미지 또는 PDF, 선택)
 honors:
  - name: "감사장, 국군지휘통신사령관"
    date: 2026
+   file: /assets/honors/2026-appreciation.jpg
  - name: "장려상, 경기대학교 ICT안전융합인재양성센터"
    date: 2026
+   file: /assets/honors/2026-encouragement.jpg
  - name: "최우수논문상, 한국데이터사이언스학회 동계학술대회"
    date: 2025
+   file: /assets/honors/2025-best-paper.jpg
  - name: "우수논문상, 한국데이터사이언스학회 춘계학술대회"
    date: 2025
+   file: /assets/honors/2025-excellent-paper.jpg
  - name: "심화캡스톤디자인 금상, 경기대학교 SW중심대학사업단"
    date: 2024
+   file: /assets/honors/2024-advanced-capstone.jpg
  - name: "SW상상기업 장려상, 경기대학교 SW중심대학사업단"
    date: 2024
+   file: /assets/honors/2024-sw-startup.jpg
  - name: "기초캡스톤디자인 금상, 경기대학교 SW중심대학사업단"
    date: 2023
+   file: /assets/honors/2023-basic-capstone.jpg
