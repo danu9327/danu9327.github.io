@@ -18,6 +18,13 @@ gscholar: "https://scholar.google.com/citations?hl=ko&user=9FhinfkAAAAJ&view_op=
 # linkedin: your-linkedin-id
 orcid: 0009-0006-0293-7544
 
+# --- 프로필 카드의 PDF 버튼 (주민등록번호를 가린 사본만 사용) ---
+certificates:
+- name: "연구과제참여확인서(석사)"
+  pdf: /assets/certificates/research-certificate-ms.pdf
+- name: "연구과제참여확인서(학사)"
+  pdf: /assets/certificates/research-certificate-bs.pdf
+
 short_bio_text_justify: true
 # [TODO] 소개글. 첫 문장은 직접 작성, 둘째 문장은 논문 제목을 바탕으로 쓴 초안입니다.
 short_bio: >-

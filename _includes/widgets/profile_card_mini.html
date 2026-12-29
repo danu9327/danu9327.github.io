@@ -117,6 +117,18 @@
                     </div>
                 </div>
 
+                {% if site.data.profile.certificates %}
+                <div class="row pb-2">
+                    <div class="col text-center">
+                        {% for cert in site.data.profile.certificates %}
+                        <a class="btn btn-sm btn-outline-secondary mt-1" target="_blank" rel="noopener" href="{{ cert.pdf | relative_url }}">
+                            <i class="fas fa-file-pdf"></i> {{ cert.name }}
+                        </a>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endif %}
+
             </div>
         </div>
     </div>
